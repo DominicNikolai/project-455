@@ -29,12 +29,12 @@ body {
 }
 
 #canvas1 {
-    position: absolute;
-    top: 50%; 
-    left: 50%;
-    width: 384px;
-    height: 512px;
-    transform: translate(-50%, -50%);
-    border: 3px solid black;
-    background: url('https://i.ibb.co/DWx6NW3/my-image.jpg')
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 384px;
+  height: 512px;
+  transform: translate(-50%, -50%);
+  border: 3px solid black;
+  background: url('https://i.ibb.co/DWx6NW3/my-image.jpg');
 }
